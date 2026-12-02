@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "wispsmp",
+  "version": "${version}",
+  "name": "Wisp SMP (Fabric)",
+  "description": "Fabric remake of the WispSMP plugin by Echovant: Snorlax, the swords, the Book o' Knowledge, the Restrictor, Thing 1 & 2, Division, the Dragon Egg, Dilation, Port, the Infinite, the Player Finder, the buttons, Index, Silhouette, Portal Wand, lives and more. Server-side only: vanilla clients can join.",
+  "authors": ["Remake of WispSMP by Echovant"],
+  "license": "All Rights Reserved",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["dev.wispsmp.WispMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

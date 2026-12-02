@@ -1,0 +1,252 @@
+{
+  "book": {
+    "costs": {
+      "creeper": 10,
+      "piglinbrute": 10,
+      "enderman": 20,
+      "elderguardian": 20,
+      "ravager": 50,
+      "wither": 50,
+      "warden": 50,
+      "fractured": 25,
+      "lumber": 20,
+      "burrow": 35,
+      "siphon": 50,
+      "randomizer": 10,
+      "kynara": 500,
+      "vindicator": 15,
+      "breeze": 20,
+      "nautilus": 10,
+      "scram": 100
+    },
+    "xp-multiplier": 2.0,
+    "protected-players": [],
+    "scram": {
+      "effect-seconds": 16,
+      "radius": 4.5,
+      "extra-cost": 0
+    },
+    "kynara": {
+      "radius": 10,
+      "max-damage": 40.0,
+      "min-damage": 8.0,
+      "damage-armor": true,
+      "armor-damage-min": 350,
+      "armor-damage-max": 400
+    },
+    "markers": {
+      "view-distance": 48,
+      "radius": 0.8
+    }
+  },
+  "restrictor": {
+    "timer": {
+      "enabled": false,
+      "seconds": 3600
+    },
+    "custom-item-timer": {
+      "enabled": false,
+      "seconds": 2700
+    },
+    "cooldowns": {
+      "normal": {
+        "default": 3600,
+        "items": {}
+      },
+      "upgraded": {
+        "default": 0,
+        "items": {}
+      }
+    }
+  },
+  "thing": {
+    "require-in-hand": false,
+    "teleport-cooldown-seconds": 10,
+    "double-death-window-ticks": 0,
+    "link-effects": true,
+    "link-health": false,
+    "link-saves": true
+  },
+  "egg": {
+    "total-points": 200,
+    "require-egg-in-inventory": true
+  },
+  "dilation": {
+    "radius": 5,
+    "seconds-per-ring": 1,
+    "hold-seconds": 3,
+    "tick-rate": 3,
+    "caster-invincible": true,
+    "cooldown-seconds": 20
+  },
+  "port": {
+    "void-world-name": "void_dimension",
+    "floor": {
+      "material": "BLACK_CONCRETE",
+      "y": 64,
+      "size-x": 20000,
+      "size-z": 10000
+    },
+    "platform": {
+      "radius": 0,
+      "y": 65,
+      "material": "OBSIDIAN"
+    },
+    "void-world-locked": true,
+    "trap-cooldown-seconds": 10800,
+    "messages": {
+      "banished": "You have been banished to the void.",
+      "attacker": "{victim} was cast into the void.",
+      "reclaimed": "Your Port returns to you.",
+      "place-blocked": "You cannot place anything in the void.",
+      "break-blocked": "You cannot break anything in the void."
+    }
+  },
+  "buttons": {
+    "range": 32,
+    "levitation": {
+      "custom": false,
+      "seconds": 10,
+      "level": 10
+    }
+  },
+  "pedestal": {
+    "countdown-seconds": 1200,
+    "countdown-size": 2.0,
+    "countdown-bars": 20,
+    "countdown-stretch": 1.5,
+    "lock-command-items": true,
+    "explosion": {
+      "cone": {
+        "enabled": true,
+        "height": 4,
+        "rings": 9,
+        "bottom-radius": 0.3,
+        "top-radius": 1.5
+      },
+      "power": 150,
+      "fire": true,
+      "break-blocks": true,
+      "lethal-radius": 16
+    },
+    "knockback": 1.4,
+    "ritual-items": 5,
+    "sky": {
+      "enabled": true,
+      "fade-ticks": 60,
+      "sound": false,
+      "sound-delay-ticks": 10
+    }
+  },
+  "ritual": {
+    "ritual-seconds": 180,
+    "explosion": {
+      "power": 16,
+      "fire": false,
+      "break-blocks": true,
+      "arm-blasts": 7,
+      "arm-spacing": 7
+    },
+    "loot-max": 1000,
+    "fractured-break-seconds": 15,
+    "cooldown-seconds": 300,
+    "outcomes": {
+      "stuff": 40,
+      "luck-potions": 18,
+      "kill": 12,
+      "launch": 8,
+      "curse": 8,
+      "nothing": 8,
+      "resistance-potion": 3,
+      "tp-button": 1,
+      "levitation-button": 1,
+      "player-finder": 1
+    }
+  },
+  "swords": {
+    "levels": {
+      "iron": 4,
+      "diamond": 3,
+      "netherite": 2
+    }
+  },
+  "index": {
+    "steal-seconds": 300,
+    "steal-cooldown-seconds": 600,
+    "scramble-cooldown-seconds": 90,
+    "notify-item": true
+  },
+  "portalwand": {
+    "worlds": [
+      "portal_tu46",
+      "portal_tu19",
+      "portal_festive",
+      "portal_tu9",
+      "portal_tu5"
+    ],
+    "exit-world": "world",
+    "exit-range": 5000,
+    "cooldown-seconds": 2,
+    "portal-seconds": 15,
+    "portal-radius": 1.0
+  },
+  "silhouette": {
+    "durability-per-second": 1
+  },
+  "lives": {
+    "enabled": true,
+    "max-lives": 3,
+    "use-ban-system": false,
+    "ban-message": "&c&lYou have run out of lives!",
+    "pvp-only-deaths": false,
+    "only-revive-death-banned": true,
+    "nametag-hearts": true,
+    "tab-plugin": true,
+    "simple-death-messages": true,
+    "death-message-color": "#D12C2C",
+    "revive-lives": {
+      "1": 60,
+      "2": 30,
+      "3": 10
+    },
+    "revive-spawn": {
+      "world": "",
+      "x": 0.0,
+      "y": 64.0,
+      "z": 0.0,
+      "yaw": 0.0,
+      "pitch": 0.0
+    },
+    "eye-of-revival": {
+      "pop-radius": 15
+    },
+    "pedestals": {
+      "once-per-player": true,
+      "spread": {
+        "enabled": true,
+        "world": "",
+        "count": 15,
+        "radius": 6000
+      },
+      "natural-spawning": {
+        "enabled": true,
+        "min-distance": 750,
+        "max-distance": 1500,
+        "nether-max-y": 100,
+        "dimensions": {
+          "normal": true,
+          "nether": true,
+          "the_end": true
+        },
+        "disabled-worlds": []
+      }
+    }
+  },
+  "division": {
+    "cast-range": 20,
+    "wind-charge-range": 6
+  },
+  "trust": {
+    "disabled-items": []
+  }
+}
